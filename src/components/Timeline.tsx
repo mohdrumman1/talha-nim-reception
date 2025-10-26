@@ -10,9 +10,9 @@ const events = [
   },
   {
     name: "Nikah / Ceremony",
-    date: "June 13th, 2026",
-    time: "2:00 PM",
-    venue: "Jones Bay Wharf, Doltone House, Sydney",
+    date: "June 5th, 2025",
+    time: "TBA",
+    venue: "TBA",
     description: "Witness our sacred union as we exchange vows in an intimate ceremony",
   },
   {

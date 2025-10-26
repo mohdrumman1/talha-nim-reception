@@ -23,9 +23,9 @@ const events = [
   },
   {
     name: "Nikah / Ceremony",
-    date: "13/06/2026",
-    time: "2:00 PM",
-    venue: "Jones Bay Wharf, Doltone House",
+    date: "05/06/2025",
+    time: "TBA",
+    venue: "TBA",
   },
   {
     name: "Reception",
