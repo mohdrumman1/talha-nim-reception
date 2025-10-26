@@ -17,9 +17,9 @@ import { Check, X, Plus, Trash2 } from "lucide-react";
 const events = [
   {
     name: "Mehndi",
-    date: "11/06/2026",
+    date: "06/06/2025",
     time: "6:00 PM",
-    venue: "Garden Venue, Sydney",
+    venue: "Ravella, 48 Watt Street Newcastle NSW 2300",
   },
   {
     name: "Nikah / Ceremony",
