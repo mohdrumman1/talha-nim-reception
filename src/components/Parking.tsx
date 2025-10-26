@@ -12,28 +12,33 @@ const Parking = () => {
 
         <div className="max-w-4xl mx-auto">
           <Card className="p-8">
-            <p className="text-wedding-text-light mb-6 text-lg">
-              Secure parking is available at the venue and nearby locations:
-            </p>
-            <ul className="space-y-4 mb-8">
-              <li className="flex items-start gap-3">
-                <MapPin className="w-6 h-6 text-wedding-rose flex-shrink-0 mt-0.5" />
-                <div>
-                  <p className="font-semibold text-wedding-text">Wilson Parking</p>
-                  <p className="text-wedding-text-light">123 Kent Street (24/7 access)</p>
+            <div className="space-y-6">
+              <div>
+                <h3 className="text-xl font-semibold text-wedding-text mb-4">Mehndi - Newcastle</h3>
+                <div className="flex items-start gap-3">
+                  <MapPin className="w-6 h-6 text-wedding-rose flex-shrink-0 mt-0.5" />
+                  <div>
+                    <p className="font-semibold text-wedding-text">Bolton Street Garage</p>
+                    <p className="text-wedding-text-light">46/50 Bolton St, Newcastle NSW 2300</p>
+                  </div>
                 </div>
-              </li>
-              <li className="flex items-start gap-3">
-                <MapPin className="w-6 h-6 text-wedding-rose flex-shrink-0 mt-0.5" />
-                <div>
-                  <p className="font-semibold text-wedding-text">Secure Parking</p>
-                  <p className="text-wedding-text-light">Sydney CBD (5-minute walk)</p>
+              </div>
+
+              <div>
+                <h3 className="text-xl font-semibold text-wedding-text mb-4">Reception - Sydney</h3>
+                <div className="flex items-start gap-3">
+                  <MapPin className="w-6 h-6 text-wedding-rose flex-shrink-0 mt-0.5" />
+                  <div>
+                    <p className="font-semibold text-wedding-text">Willson Parking</p>
+                    <p className="text-wedding-text-light">Jones Bay Wharf</p>
+                  </div>
                 </div>
-              </li>
-            </ul>
-            <p className="text-wedding-text-light mb-6">
-              Ride-sharing services (Uber/Lyft) are readily available throughout Sydney CBD.
-            </p>
+              </div>
+
+              <p className="text-wedding-text-light pt-4">
+                Ride-sharing services (Uber/DiDi) are readily available in both locations.
+              </p>
+            </div>
             <Button
               variant="outline"
               className="border-wedding-rose text-wedding-rose hover:bg-wedding-rose hover:text-white"
