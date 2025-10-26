@@ -497,10 +497,9 @@ const RSVPPage = () => {
           </div>
         </form>
 
-        <div className="text-center text-sm text-wedding-text-light mt-8 space-y-1">
-          <p>We only use your details for RSVP and seating planning.</p>
-          <p className="font-medium">RSVP by early March 2026</p>
-        </div>
+        <p className="text-center text-sm text-wedding-text-light mt-8">
+          We only use your details for RSVP and seating planning.
+        </p>
       </div>
     </div>
   );
