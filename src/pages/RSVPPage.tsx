@@ -368,7 +368,7 @@ const RSVPPage = () => {
                   name={`eventResponses.${index}.status`}
                   control={control}
                   render={({ field }) => (
-                    <div className="p-4 border border-wedding-rose/20 rounded-lg hover:shadow-md transition-shadow">
+                    <div className="p-4 border border-wedding-rose/20 rounded-lg hover:shadow-md transition-shadow bg-background">
                       <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
                         <div className="flex-1">
                           <h3 className="text-xl font-serif font-semibold mb-1">
