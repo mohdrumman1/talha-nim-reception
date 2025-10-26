@@ -31,7 +31,7 @@ const events = [
     name: "Reception",
     date: "13/06/2026",
     time: "7:00 PM",
-    venue: "Jones Bay Wharf, Doltone House, Level 3/26-32 Pirrama Road, Pyrmont, NSW 2009",
+    venue: "Jones Bay Wharf, Doltone House\nLevel 3/26-32 Pirrama Road, Pyrmont, NSW 2009",
   },
 ];
 
@@ -377,7 +377,7 @@ const RSVPPage = () => {
                           <p className="text-sm text-wedding-text-light">
                             {event.date} • {event.time}
                           </p>
-                          <p className="text-sm text-wedding-text-light">{event.venue}</p>
+                          <p className="text-sm text-wedding-text-light whitespace-pre-line">{event.venue}</p>
                         </div>
 
                         <RadioGroup

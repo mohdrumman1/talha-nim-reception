@@ -19,7 +19,7 @@ const events = [
     name: "Reception",
     date: "June 13th, 2026",
     time: "7:00 PM",
-    venue: "Jones Bay Wharf, Doltone House, Level 3/26-32 Pirrama Road, Pyrmont, NSW 2009",
+    venue: "Jones Bay Wharf, Doltone House\nLevel 3/26-32 Pirrama Road, Pyrmont, NSW 2009",
     description: "Celebrate with us through dinner, dancing, and joyous festivities",
   },
 ];
@@ -73,7 +73,7 @@ const Timeline = () => {
 
                     <div className="flex items-start gap-2 text-wedding-text">
                       <MapPin className="w-5 h-5 text-wedding-rose flex-shrink-0 mt-0.5" />
-                      <span className="font-medium">{event.venue}</span>
+                      <span className="font-medium whitespace-pre-line">{event.venue}</span>
                     </div>
                   </div>
 
