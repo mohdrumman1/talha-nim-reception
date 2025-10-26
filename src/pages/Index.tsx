@@ -1,7 +1,6 @@
 import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import Countdown from "@/components/Countdown";
-import RSVP from "@/components/RSVP";
 import Accommodation from "@/components/Accommodation";
 
 const Index = () => {
@@ -10,7 +9,6 @@ const Index = () => {
       <Navigation />
       <Hero />
       <Countdown />
-      <RSVP />
       <Accommodation />
     </div>
   );
