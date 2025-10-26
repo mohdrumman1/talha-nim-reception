@@ -44,7 +44,7 @@ const Accommodation = () => {
     },
     {
       name: "QT Newcastle",
-      description: "1. Click on 'I HAVE A CODE' 2. In the 'CORPORATE ID' field enter: RAVELLA",
+      description: "1. Click on 'I HAVE A CODE'\n2. In the 'CORPORATE ID' field enter: RAVELLA",
       distance: "700m from Ravella",
       price: "",
       url: "https://www.qthotels.com/newcastle",
@@ -91,7 +91,7 @@ const Accommodation = () => {
                   <h4 className="text-xl font-serif font-semibold mb-3 text-wedding-text">
                     {hotel.name}
                   </h4>
-                  <p className="text-wedding-text-light mb-4 text-sm">{hotel.description}</p>
+                  <p className="text-wedding-text-light mb-4 text-sm whitespace-pre-line">{hotel.description}</p>
                   <div className="space-y-2 mb-4">
                     <p className="text-sm text-wedding-text-light">
                       Distance: {hotel.distance}
