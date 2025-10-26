@@ -7,7 +7,7 @@ const Parking = () => {
     <section id="parking" className="py-20 bg-wedding-cream">
       <div className="container mx-auto px-6">
         <h2 className="text-4xl md:text-5xl font-serif text-center mb-16 text-wedding-text">
-          Parking Information
+          Parking
         </h2>
 
         <div className="max-w-4xl mx-auto">
