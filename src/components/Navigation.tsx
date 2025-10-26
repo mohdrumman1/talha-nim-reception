@@ -30,7 +30,7 @@ const Navigation = () => {
   };
 
   const handleRSVPClick = () => {
-    navigate("/rsvp");
+    scrollToSection("rsvp");
   };
 
   return (
@@ -54,7 +54,7 @@ const Navigation = () => {
             </Button>
             <Button
               variant="ghost"
-              onClick={handleRSVPClick}
+              onClick={() => scrollToSection("rsvp")}
               className="text-foreground hover:text-wedding-rose"
             >
               RSVP
