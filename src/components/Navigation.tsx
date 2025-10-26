@@ -1,7 +1,10 @@
 import { useState, useEffect } from "react";
+import { useNavigate, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
 const Navigation = () => {
+  const navigate = useNavigate();
+  const location = useLocation();
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -13,8 +16,21 @@ const Navigation = () => {
   }, []);
 
   const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    element?.scrollIntoView({ behavior: "smooth" });
+    // If not on home page, navigate to home first
+    if (location.pathname !== "/") {
+      navigate("/");
+      setTimeout(() => {
+        const element = document.getElementById(id);
+        element?.scrollIntoView({ behavior: "smooth" });
+      }, 100);
+    } else {
+      const element = document.getElementById(id);
+      element?.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  const handleRSVPClick = () => {
+    navigate("/rsvp");
   };
 
   return (
@@ -45,7 +61,7 @@ const Navigation = () => {
             </Button>
             <Button
               variant="ghost"
-              onClick={() => scrollToSection("rsvp")}
+              onClick={handleRSVPClick}
               className="text-foreground hover:text-wedding-rose"
             >
               RSVP

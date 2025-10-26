@@ -1,1 +1,4 @@
 project_id = "iqbhbfpejrxqrjrgfepm"
+
+[functions.submit-rsvp]
+verify_jwt = false
