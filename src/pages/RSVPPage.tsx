@@ -12,7 +12,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
-import { Heart, Check, X, Plus, Trash2, ArrowLeft } from "lucide-react";
+import { Check, X, Plus, Trash2, ArrowLeft } from "lucide-react";
 
 const events = [
   {
@@ -271,7 +271,6 @@ const RSVPPage = () => {
         </Button>
         
         <div className="text-center mb-12 animate-in fade-in duration-700">
-          <Heart className="w-12 h-12 text-wedding-rose mx-auto mb-4" fill="currentColor" />
           <h1 className="text-4xl md:text-5xl font-serif mb-4 text-wedding-text">
             RSVP to Our Celebrations
           </h1>
