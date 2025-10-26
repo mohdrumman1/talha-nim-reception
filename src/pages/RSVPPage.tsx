@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import { useForm, Controller } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -11,7 +12,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
-import { Heart, Check, X, Plus, Trash2 } from "lucide-react";
+import { Heart, Check, X, Plus, Trash2, ArrowLeft } from "lucide-react";
 
 const events = [
   {
@@ -66,6 +67,7 @@ const rsvpSchema = z.object({
 type RSVPFormData = z.infer<typeof rsvpSchema>;
 
 const RSVPPage = () => {
+  const navigate = useNavigate();
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
@@ -165,6 +167,15 @@ const RSVPPage = () => {
     return (
       <div className="min-h-screen bg-wedding-cream py-20">
         <div className="container mx-auto px-6 max-w-3xl">
+          <Button
+            onClick={() => navigate("/")}
+            variant="ghost"
+            className="mb-8 text-wedding-text hover:text-wedding-rose"
+          >
+            <ArrowLeft className="w-4 h-4 mr-2" />
+            Back to Main Site
+          </Button>
+          
           <div className="text-center mb-12 animate-in fade-in duration-700">
             <div className="w-20 h-20 bg-wedding-rose rounded-full flex items-center justify-center mx-auto mb-6">
               <Check className="w-10 h-10 text-white" />
@@ -251,6 +262,15 @@ const RSVPPage = () => {
   return (
     <div className="min-h-screen bg-background py-20">
       <div className="container mx-auto px-6 max-w-4xl">
+        <Button
+          onClick={() => navigate("/")}
+          variant="ghost"
+          className="mb-8 text-wedding-text hover:text-wedding-rose"
+        >
+          <ArrowLeft className="w-4 h-4 mr-2" />
+          Back to Main Site
+        </Button>
+        
         <div className="text-center mb-12 animate-in fade-in duration-700">
           <Heart className="w-12 h-12 text-wedding-rose mx-auto mb-4" fill="currentColor" />
           <h1 className="text-4xl md:text-5xl font-serif mb-4 text-wedding-text">
