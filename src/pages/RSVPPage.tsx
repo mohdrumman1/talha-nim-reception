@@ -266,7 +266,7 @@ const RSVPPage = () => {
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-8">
           {/* Guest Details Section - NOW FIRST */}
-          <Card className="p-6">
+          <Card className="p-6 bg-[hsl(var(--wedding-cream))]">
             <h2 className="text-2xl font-serif mb-6 text-wedding-text">Guest Details</h2>
 
             <div className="space-y-6">
@@ -355,7 +355,7 @@ const RSVPPage = () => {
           </Card>
 
           {/* Events Section - NOW SECOND */}
-          <Card className="p-6">
+          <Card className="p-6 bg-[hsl(var(--wedding-cream))]">
             <h2 className="text-2xl font-serif mb-6 text-wedding-text">Event Attendance</h2>
             <p className="text-sm text-wedding-text-light mb-6">
               Please select your attendance for each event
