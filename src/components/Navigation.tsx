@@ -54,13 +54,6 @@ const Navigation = () => {
             </Button>
             <Button
               variant="ghost"
-              onClick={() => scrollToSection("story")}
-              className="text-foreground hover:text-wedding-rose"
-            >
-              Our Story
-            </Button>
-            <Button
-              variant="ghost"
               onClick={handleRSVPClick}
               className="text-foreground hover:text-wedding-rose"
             >
