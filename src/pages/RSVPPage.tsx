@@ -263,8 +263,8 @@ const RSVPPage = () => {
               We're hosting multiple events leading up to our special day. Please let us know which
               celebrations you'll be joining us for!
             </p>
-            <p className="text-lg text-wedding-text-light">
-              RSVP by early March 2026
+            <p className="text-lg text-wedding-text-light underline">
+              Please RSVP by early March 2026.
             </p>
           </div>
         </div>
