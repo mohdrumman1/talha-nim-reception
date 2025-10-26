@@ -26,13 +26,9 @@ const Hero = () => {
         <h1 className="font-serif text-6xl md:text-8xl font-bold mb-4">
           Talha & Nimrah
         </h1>
-        <p className="text-xl md:text-2xl mb-4 font-light">
+        <p className="text-xl md:text-2xl mb-8 font-light">
           Are celebrating their union in marriage
         </p>
-        <div className="space-y-2 mb-8">
-          <p className="text-2xl md:text-3xl font-serif">June 13th, 2026</p>
-          <p className="text-lg md:text-xl">Jones Bay Wharf, Doltone House, Sydney</p>
-        </div>
         <Button
           onClick={() => scrollToSection("rsvp")}
           size="lg"
