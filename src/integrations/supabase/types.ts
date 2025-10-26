@@ -14,7 +14,45 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      rsvps: {
+        Row: {
+          created_at: string
+          dietary_requirements: string[] | null
+          email: string
+          event_responses: Json
+          extra_guests: Json | null
+          full_name: string
+          id: string
+          number_of_guests: number
+          special_requests: string | null
+          updated_at: string
+        }
+        Insert: {
+          created_at?: string
+          dietary_requirements?: string[] | null
+          email: string
+          event_responses: Json
+          extra_guests?: Json | null
+          full_name: string
+          id?: string
+          number_of_guests: number
+          special_requests?: string | null
+          updated_at?: string
+        }
+        Update: {
+          created_at?: string
+          dietary_requirements?: string[] | null
+          email?: string
+          event_responses?: Json
+          extra_guests?: Json | null
+          full_name?: string
+          id?: string
+          number_of_guests?: number
+          special_requests?: string | null
+          updated_at?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
