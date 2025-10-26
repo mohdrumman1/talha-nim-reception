@@ -12,7 +12,7 @@ const events = [
     name: "Mehndi",
     date: "June 6th, 2025",
     time: "6:00 PM",
-    venue: "Ravella, 48 Watt Street Newcastle NSW 2300",
+    venue: "Ravella\n48 Watt Street Newcastle NSW 2300",
     description: "Join us for a beautiful evening of traditional mehndi ceremony with music and celebration",
   },
   {

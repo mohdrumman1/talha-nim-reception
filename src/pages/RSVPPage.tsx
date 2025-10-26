@@ -25,7 +25,7 @@ const events = [
     name: "Mehndi",
     date: "06/06/2025",
     time: "6:00 PM",
-    venue: "Ravella, 48 Watt Street Newcastle NSW 2300",
+    venue: "Ravella\n48 Watt Street Newcastle NSW 2300",
   },
   {
     name: "Reception",
