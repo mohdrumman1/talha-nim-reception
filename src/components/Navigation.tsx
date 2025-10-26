@@ -45,13 +45,6 @@ const Navigation = () => {
             T & N
           </div>
           <div className="hidden md:flex items-center gap-8">
-            <Button
-              variant="ghost"
-              onClick={() => scrollToSection("home")}
-              className="text-foreground hover:text-wedding-rose"
-            >
-              Home
-            </Button>
           </div>
         </div>
       </div>
