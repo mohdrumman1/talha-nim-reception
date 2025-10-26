@@ -153,12 +153,6 @@ const Accommodation = () => {
               </Card>
             ))}
             </div>
-            <div className="mt-8 p-6 bg-wedding-cream rounded-2xl text-center">
-              <p className="text-wedding-text-light">
-                Use code <span className="font-semibold text-wedding-rose">"TALHANIMRAH2026"</span> for
-                special wedding rates at participating hotels
-              </p>
-            </div>
           </div>
         </div>
       </div>

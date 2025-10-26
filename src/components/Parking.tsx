@@ -38,8 +38,8 @@ const Parking = () => {
                 <div className="flex items-start gap-3">
                   <MapPin className="w-6 h-6 text-wedding-rose flex-shrink-0 mt-0.5" />
                   <div>
-                    <p className="font-semibold text-wedding-text">Willson Parking</p>
-                    <p className="text-wedding-text-light">Jones Bay Wharf</p>
+                    <p className="font-semibold text-wedding-text">Wilson Parking - Jones Bay Wharf</p>
+                    <p className="text-wedding-text-light">17/23 Pirrama Rd, Pyrmont NSW 2009</p>
                   </div>
                 </div>
               </div>
