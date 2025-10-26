@@ -2,18 +2,18 @@ import { Calendar, Clock, MapPin } from "lucide-react";
 
 const events = [
   {
-    name: "Mehndi",
-    date: "June 6th, 2025",
-    time: "6:00 PM",
-    venue: "Ravella, 48 Watt Street Newcastle NSW 2300",
-    description: "Join us for a beautiful evening of traditional mehndi ceremony with music and celebration",
-  },
-  {
     name: "Nikah / Ceremony",
     date: "June 5th, 2025",
     time: "TBA",
     venue: "TBA",
     description: "Witness our sacred union as we exchange vows in an intimate ceremony",
+  },
+  {
+    name: "Mehndi",
+    date: "June 6th, 2025",
+    time: "6:00 PM",
+    venue: "Ravella, 48 Watt Street Newcastle NSW 2300",
+    description: "Join us for a beautiful evening of traditional mehndi ceremony with music and celebration",
   },
   {
     name: "Reception",
