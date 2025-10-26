@@ -169,7 +169,7 @@ const RSVPPage = () => {
           <Button
             onClick={() => navigate("/")}
             variant="ghost"
-            className="mb-8 text-wedding-text hover:text-wedding-rose"
+            className="mb-8 text-wedding-text-light/40 hover:text-white hover:bg-wedding-rose transition-all duration-300"
           >
             <ArrowLeft className="w-4 h-4 mr-2" />
             Back to Main Site
@@ -264,7 +264,7 @@ const RSVPPage = () => {
         <Button
           onClick={() => navigate("/")}
           variant="ghost"
-          className="mb-8 text-wedding-text hover:text-wedding-rose"
+          className="mb-8 text-wedding-text-light/40 hover:text-white hover:bg-wedding-rose transition-all duration-300"
         >
           <ArrowLeft className="w-4 h-4 mr-2" />
           Back to Main Site
