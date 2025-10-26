@@ -15,11 +15,20 @@ const Parking = () => {
             <div className="space-y-6">
               <div>
                 <h3 className="text-xl font-semibold text-wedding-text mb-4">Mehndi - Newcastle</h3>
-                <div className="flex items-start gap-3">
-                  <MapPin className="w-6 h-6 text-wedding-rose flex-shrink-0 mt-0.5" />
-                  <div>
-                    <p className="font-semibold text-wedding-text">Bolton Street Garage</p>
-                    <p className="text-wedding-text-light">46/50 Bolton St, Newcastle NSW 2300</p>
+                <div className="space-y-3">
+                  <div className="flex items-start gap-3">
+                    <MapPin className="w-6 h-6 text-wedding-rose flex-shrink-0 mt-0.5" />
+                    <div>
+                      <p className="font-semibold text-wedding-text">Bolton Street Garage</p>
+                      <p className="text-wedding-text-light">46/50 Bolton St, Newcastle NSW 2300</p>
+                    </div>
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <MapPin className="w-6 h-6 text-wedding-rose flex-shrink-0 mt-0.5" />
+                    <div>
+                      <p className="font-semibold text-wedding-text">Street Parking</p>
+                      <p className="text-wedding-text-light">Available around Ravella</p>
+                    </div>
                   </div>
                 </div>
               </div>
