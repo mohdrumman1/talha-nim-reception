@@ -258,10 +258,15 @@ const RSVPPage = () => {
           <h1 className="text-4xl md:text-5xl font-serif mb-4 text-wedding-text">
             RSVP to Our Celebrations
           </h1>
-          <p className="text-lg text-wedding-text-light max-w-2xl mx-auto">
-            We're hosting multiple events leading up to our special day. Please let us know which
-            celebrations you'll be joining us for!
-          </p>
+          <div className="max-w-2xl mx-auto text-center space-y-1">
+            <p className="text-lg text-wedding-text-light">
+              We're hosting multiple events leading up to our special day. Please let us know which
+              celebrations you'll be joining us for!
+            </p>
+            <p className="text-sm text-wedding-text-light font-medium">
+              RSVP by early March 2026
+            </p>
+          </div>
         </div>
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-8">
