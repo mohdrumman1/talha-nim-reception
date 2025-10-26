@@ -14,7 +14,7 @@ const Parking = () => {
           <Card className="p-8">
             <div className="space-y-6">
               <div>
-                <h3 className="text-xl font-semibold text-wedding-text mb-4">Mehndi - Newcastle</h3>
+                <h3 className="text-2xl font-semibold text-wedding-text mb-4">Mehndi - Newcastle</h3>
                 <div className="space-y-3">
                   <div className="flex items-start gap-3">
                     <MapPin className="w-6 h-6 text-wedding-rose flex-shrink-0 mt-0.5" />
@@ -34,7 +34,7 @@ const Parking = () => {
               </div>
 
               <div>
-                <h3 className="text-xl font-semibold text-wedding-text mb-4">Reception - Sydney</h3>
+                <h3 className="text-2xl font-semibold text-wedding-text mb-4">Reception - Sydney</h3>
                 <div className="flex items-start gap-3">
                   <MapPin className="w-6 h-6 text-wedding-rose flex-shrink-0 mt-0.5" />
                   <div>
