@@ -1,0 +1,93 @@
+import { Calendar, Clock, MapPin } from "lucide-react";
+
+const events = [
+  {
+    name: "Mehndi",
+    date: "June 6th, 2025",
+    time: "6:00 PM",
+    venue: "Ravella, 48 Watt Street Newcastle NSW 2300",
+    description: "Join us for a beautiful evening of traditional mehndi ceremony with music and celebration",
+  },
+  {
+    name: "Nikah / Ceremony",
+    date: "June 13th, 2026",
+    time: "2:00 PM",
+    venue: "Jones Bay Wharf, Doltone House, Sydney",
+    description: "Witness our sacred union as we exchange vows in an intimate ceremony",
+  },
+  {
+    name: "Reception",
+    date: "June 13th, 2026",
+    time: "7:00 PM",
+    venue: "Jones Bay Wharf, Doltone House, Sydney",
+    description: "Celebrate with us through dinner, dancing, and joyous festivities",
+  },
+];
+
+const Timeline = () => {
+  return (
+    <section id="timeline" className="py-20 bg-white">
+      <div className="container mx-auto px-6">
+        <h2 className="text-4xl md:text-5xl font-serif text-center mb-4 text-wedding-text">
+          Our Celebration Journey
+        </h2>
+        <p className="text-center text-wedding-text-light mb-16 max-w-2xl mx-auto">
+          Join us for multiple events as we celebrate our union with family and friends
+        </p>
+
+        <div className="max-w-4xl mx-auto">
+          <div className="relative">
+            {/* Timeline line */}
+            <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-0.5 h-full bg-wedding-rose/20"></div>
+
+            {events.map((event, index) => (
+              <div
+                key={index}
+                className={`relative mb-12 last:mb-0 ${
+                  index % 2 === 0 ? "md:pr-1/2" : "md:pl-1/2 md:text-right"
+                }`}
+              >
+                {/* Timeline dot */}
+                <div className="hidden md:block absolute left-1/2 top-8 transform -translate-x-1/2 w-4 h-4 rounded-full bg-wedding-rose border-4 border-white shadow-lg"></div>
+
+                {/* Event card */}
+                <div
+                  className={`bg-wedding-cream rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-xl transition-shadow ${
+                    index % 2 === 0 ? "md:mr-8" : "md:ml-8"
+                  }`}
+                >
+                  <h3 className="text-2xl md:text-3xl font-serif text-wedding-text mb-4">
+                    {event.name}
+                  </h3>
+
+                  <div className={`space-y-3 ${index % 2 === 0 ? "" : "md:flex md:flex-col md:items-end"}`}>
+                    <div className="flex items-center gap-2 text-wedding-text">
+                      <Calendar className="w-5 h-5 text-wedding-rose flex-shrink-0" />
+                      <span className="font-medium">{event.date}</span>
+                    </div>
+
+                    <div className="flex items-center gap-2 text-wedding-text">
+                      <Clock className="w-5 h-5 text-wedding-rose flex-shrink-0" />
+                      <span className="font-medium">{event.time}</span>
+                    </div>
+
+                    <div className="flex items-start gap-2 text-wedding-text">
+                      <MapPin className="w-5 h-5 text-wedding-rose flex-shrink-0 mt-0.5" />
+                      <span className="font-medium">{event.venue}</span>
+                    </div>
+                  </div>
+
+                  <p className="mt-4 text-wedding-text-light leading-relaxed">
+                    {event.description}
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Timeline;
