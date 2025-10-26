@@ -12,7 +12,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
-import { Check, X, Plus, Trash2, ArrowLeft } from "lucide-react";
+import { Check, X, Plus, Trash2 } from "lucide-react";
 
 const events = [
   {
@@ -166,14 +166,6 @@ const RSVPPage = () => {
     return (
       <div className="min-h-screen bg-wedding-cream py-20">
         <div className="container mx-auto px-6 max-w-3xl">
-          <Button
-            onClick={() => navigate("/")}
-            variant="ghost"
-            className="mb-8 text-wedding-text-light/40 hover:text-white hover:bg-wedding-rose transition-all duration-300"
-          >
-            <ArrowLeft className="w-4 h-4 mr-2" />
-            Back to Main Site
-          </Button>
           
           <div className="text-center mb-12 animate-in fade-in duration-700">
             <div className="w-20 h-20 bg-wedding-rose rounded-full flex items-center justify-center mx-auto mb-6">
@@ -261,14 +253,6 @@ const RSVPPage = () => {
   return (
     <div className="min-h-screen bg-background py-20">
       <div className="container mx-auto px-6 max-w-4xl">
-        <Button
-          onClick={() => navigate("/")}
-          variant="ghost"
-          className="mb-8 text-wedding-text-light/40 hover:text-white hover:bg-wedding-rose transition-all duration-300"
-        >
-          <ArrowLeft className="w-4 h-4 mr-2" />
-          Back to Main Site
-        </Button>
         
         <div className="text-center mb-12 animate-in fade-in duration-700">
           <h1 className="text-4xl md:text-5xl font-serif mb-4 text-wedding-text">
