@@ -321,7 +321,7 @@ const RSVPPage = () => {
                       name="dietaryRequirements"
                       control={control}
                       render={({ field }) => (
-                        <div className="flex items-center space-x-2">
+                        <div className="flex items-center space-x-2 p-2 rounded bg-background">
                           <Checkbox
                             id={option}
                             checked={field.value?.includes(option)}
