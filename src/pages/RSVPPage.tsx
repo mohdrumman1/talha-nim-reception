@@ -476,20 +476,22 @@ const RSVPPage = () => {
           )}
 
           {/* Submit Button */}
-          <div className="sticky bottom-6 bg-background/95 backdrop-blur-sm p-6 rounded-2xl shadow-lg border border-wedding-rose/20">
+          <div className="sticky bottom-6 backdrop-blur-sm p-6 rounded-2xl shadow-lg border border-wedding-rose/20" style={{ backgroundColor: '#802445' }}>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
                 type="button"
                 onClick={handleReset}
                 variant="outline"
-                className="border-wedding-rose/30 hover:bg-wedding-rose/10"
+                className="border-white/30 hover:bg-white/10"
+                style={{ color: '#f8d5e0' }}
               >
                 Reset
               </Button>
               <Button
                 type="submit"
                 disabled={!isValid || isSubmitting}
-                className="bg-wedding-rose hover:bg-wedding-rose/90 text-white px-12 py-6 text-lg rounded-full disabled:opacity-50"
+                className="px-12 py-6 text-lg rounded-full disabled:opacity-50 bg-white/20 hover:bg-white/30 border border-white/30"
+                style={{ color: '#f8d5e0' }}
               >
                 {isSubmitting ? "Submitting..." : "Submit RSVP"}
               </Button>
