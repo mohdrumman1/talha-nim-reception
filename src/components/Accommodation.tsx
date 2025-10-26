@@ -5,6 +5,13 @@ import { ExternalLink } from "lucide-react";
 const Accommodation = () => {
   const hotels = [
     {
+      name: "Hilton Sydney",
+      description: "Modern luxury hotel in the heart of Sydney CBD.",
+      distance: "0.1 km from CBD",
+      price: "From AUD 320/night",
+      url: "https://www.hilton.com/en/hotels/sydhitw-hilton-sydney/",
+    },
+    {
       name: "Four Seasons Hotel Sydney",
       description: "Luxury hotel with harbour views, spa, and fine dining.",
       distance: "0.2 km from CBD",
