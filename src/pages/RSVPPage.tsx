@@ -31,7 +31,7 @@ const events = [
     name: "Reception",
     date: "13/06/2026",
     time: "7:00 PM",
-    venue: "Jones Bay Wharf, Doltone House",
+    venue: "Jones Bay Wharf, Doltone House, Level 3/26-32 Pirrama Road, Pyrmont, NSW 2009",
   },
 ];
 
