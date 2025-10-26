@@ -52,32 +52,33 @@ const Timeline = () => {
 
                 {/* Event card */}
                 <div
-                  className={`bg-wedding-cream rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-xl transition-shadow ${
+                  className={`rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-xl transition-shadow ${
                     index % 2 === 0 ? "md:mr-8" : "md:ml-8"
                   }`}
+                  style={{ backgroundColor: '#802445' }}
                 >
-                  <h3 className="text-2xl md:text-3xl font-serif text-wedding-text mb-4">
+                  <h3 className="text-2xl md:text-3xl font-serif text-white mb-4">
                     {event.name}
                   </h3>
 
                   <div className={`space-y-3 ${index % 2 === 0 ? "" : "md:flex md:flex-col md:items-end"}`}>
-                    <div className="flex items-center gap-2 text-wedding-text">
-                      <Calendar className="w-5 h-5 text-wedding-rose flex-shrink-0" />
+                    <div className="flex items-center gap-2 text-white">
+                      <Calendar className="w-5 h-5 text-white flex-shrink-0" />
                       <span className="font-medium">{event.date}</span>
                     </div>
 
-                    <div className="flex items-center gap-2 text-wedding-text">
-                      <Clock className="w-5 h-5 text-wedding-rose flex-shrink-0" />
+                    <div className="flex items-center gap-2 text-white">
+                      <Clock className="w-5 h-5 text-white flex-shrink-0" />
                       <span className="font-medium">{event.time}</span>
                     </div>
 
-                    <div className="flex items-start gap-2 text-wedding-text">
-                      <MapPin className="w-5 h-5 text-wedding-rose flex-shrink-0 mt-0.5" />
+                    <div className="flex items-start gap-2 text-white">
+                      <MapPin className="w-5 h-5 text-white flex-shrink-0 mt-0.5" />
                       <span className="font-medium whitespace-pre-line">{event.venue}</span>
                     </div>
                   </div>
 
-                  <p className="mt-4 text-wedding-text-light leading-relaxed">
+                  <p className="mt-4 text-white/90 leading-relaxed">
                     {event.description}
                   </p>
                 </div>
