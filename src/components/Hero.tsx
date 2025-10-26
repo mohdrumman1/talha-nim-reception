@@ -23,8 +23,8 @@ const Hero = () => {
       </div>
 
       <div className="relative z-10 text-center text-white px-6 animate-in fade-in duration-1000">
-        <p className="text-2xl md:text-3xl mb-6 font-light">
-          بِسْمِ ٱللَّٰهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
+        <p className="text-3xl md:text-4xl mb-6 font-light">
+          ﷽
         </p>
         <h1 className="font-serif text-6xl md:text-8xl font-bold mb-4">
           Talha & Nimrah
