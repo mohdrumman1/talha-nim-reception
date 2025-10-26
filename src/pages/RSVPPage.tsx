@@ -39,7 +39,6 @@ const dietaryOptions = [
   "None",
   "Vegetarian",
   "Vegan",
-  "Halal",
   "Gluten-Free",
   "Dairy-Free",
   "Other",
@@ -283,68 +282,7 @@ const RSVPPage = () => {
         </div>
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-8">
-          {/* Events Section */}
-          <Card className="p-6">
-            <h2 className="text-2xl font-serif mb-6 text-wedding-text">Event Attendance</h2>
-            <p className="text-sm text-wedding-text-light mb-6">
-              Please select your attendance for each event
-            </p>
-
-            <div className="space-y-6">
-              {events.map((event, index) => (
-                <Controller
-                  key={event.name}
-                  name={`eventResponses.${index}.status`}
-                  control={control}
-                  render={({ field }) => (
-                    <div className="p-4 border border-wedding-rose/20 rounded-lg hover:shadow-md transition-shadow">
-                      <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-                        <div className="flex-1">
-                          <h3 className="text-xl font-serif font-semibold mb-1">
-                            {event.name}
-                          </h3>
-                          <p className="text-sm text-wedding-text-light">
-                            {event.date} • {event.time}
-                          </p>
-                          <p className="text-sm text-wedding-text-light">{event.venue}</p>
-                        </div>
-
-                        <RadioGroup
-                          value={field.value}
-                          onValueChange={field.onChange}
-                          className="flex gap-4"
-                        >
-                          <div className="flex items-center space-x-2">
-                            <RadioGroupItem value="Attending" id={`${event.name}-attending`} />
-                            <Label
-                              htmlFor={`${event.name}-attending`}
-                              className="cursor-pointer"
-                            >
-                              Attending
-                            </Label>
-                          </div>
-                          <div className="flex items-center space-x-2">
-                            <RadioGroupItem
-                              value="Not Attending"
-                              id={`${event.name}-not-attending`}
-                            />
-                            <Label
-                              htmlFor={`${event.name}-not-attending`}
-                              className="cursor-pointer"
-                            >
-                              Not Attending
-                            </Label>
-                          </div>
-                        </RadioGroup>
-                      </div>
-                    </div>
-                  )}
-                />
-              ))}
-            </div>
-          </Card>
-
-          {/* Guest Details */}
+          {/* Guest Details Section - NOW FIRST */}
           <Card className="p-6">
             <h2 className="text-2xl font-serif mb-6 text-wedding-text">Guest Details</h2>
 
@@ -430,6 +368,67 @@ const RSVPPage = () => {
                   placeholder="Any special accommodations or requests..."
                 />
               </div>
+            </div>
+          </Card>
+
+          {/* Events Section - NOW SECOND */}
+          <Card className="p-6">
+            <h2 className="text-2xl font-serif mb-6 text-wedding-text">Event Attendance</h2>
+            <p className="text-sm text-wedding-text-light mb-6">
+              Please select your attendance for each event
+            </p>
+
+            <div className="space-y-6">
+              {events.map((event, index) => (
+                <Controller
+                  key={event.name}
+                  name={`eventResponses.${index}.status`}
+                  control={control}
+                  render={({ field }) => (
+                    <div className="p-4 border border-wedding-rose/20 rounded-lg hover:shadow-md transition-shadow">
+                      <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+                        <div className="flex-1">
+                          <h3 className="text-xl font-serif font-semibold mb-1">
+                            {event.name}
+                          </h3>
+                          <p className="text-sm text-wedding-text-light">
+                            {event.date} • {event.time}
+                          </p>
+                          <p className="text-sm text-wedding-text-light">{event.venue}</p>
+                        </div>
+
+                        <RadioGroup
+                          value={field.value}
+                          onValueChange={field.onChange}
+                          className="flex gap-4"
+                        >
+                          <div className="flex items-center space-x-2">
+                            <RadioGroupItem value="Attending" id={`${event.name}-attending`} />
+                            <Label
+                              htmlFor={`${event.name}-attending`}
+                              className="cursor-pointer"
+                            >
+                              Attending
+                            </Label>
+                          </div>
+                          <div className="flex items-center space-x-2">
+                            <RadioGroupItem
+                              value="Not Attending"
+                              id={`${event.name}-not-attending`}
+                            />
+                            <Label
+                              htmlFor={`${event.name}-not-attending`}
+                              className="cursor-pointer"
+                            >
+                              Not Attending
+                            </Label>
+                          </div>
+                        </RadioGroup>
+                      </div>
+                    </div>
+                  )}
+                />
+              ))}
             </div>
           </Card>
 
