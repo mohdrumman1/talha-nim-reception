@@ -51,6 +51,12 @@ const Navigation = () => {
             >
               Dress Code
             </button>
+            <button
+              onClick={() => navigate("/photos")}
+              className="text-wedding-text hover:text-wedding-rose transition-colors"
+            >
+              Photos
+            </button>
             <Button
               onClick={handleRSVPClick}
               className="bg-wedding-rose hover:bg-wedding-rose/90"
