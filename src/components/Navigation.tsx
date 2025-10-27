@@ -46,12 +46,6 @@ const Navigation = () => {
           </div>
           <div className="hidden md:flex items-center gap-8">
             <button
-              onClick={() => scrollToSection("timeline")}
-              className="text-wedding-text hover:text-wedding-rose transition-colors"
-            >
-              Events
-            </button>
-            <button
               onClick={() => navigate("/dress-code")}
               className="text-wedding-text hover:text-wedding-rose transition-colors"
             >
