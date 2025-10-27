@@ -21,7 +21,7 @@ const Photos = () => {
           Photos
         </h1>
         <p className="text-center text-wedding-text-light mb-16 max-w-2xl mx-auto text-lg">
-          Our journey together captured in moments
+          Check back here after the wedding to see photos from our special day.
         </p>
 
         <div className="max-w-6xl mx-auto">
