@@ -20,7 +20,7 @@ const Index = () => {
       <Accommodation />
       <footer className="bg-secondary py-8 text-center">
         <p className="text-foreground">
-          If you have any questions, please don't hesitate to contact Nim on 0429601658 or reach out to Farhana on 0404185125.
+          If you have any questions, please don't hesitate to contact Nimrah on 0429601658 or reach out to Farhana on 0404185125.
         </p>
       </footer>
     </div>
