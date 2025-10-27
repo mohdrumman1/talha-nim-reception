@@ -62,19 +62,19 @@ const Timeline = () => {
                   </h3>
 
                   <div className={`space-y-3 ${index % 2 === 0 ? "" : "md:flex md:flex-col md:items-end"}`}>
-                    <div className="flex items-center gap-2 text-white">
+                    <div className={`flex items-center gap-2 text-white ${index === 1 ? "flex-row-reverse justify-end" : ""}`}>
                       <Calendar className="w-5 h-5 text-white flex-shrink-0" />
                       <span className="font-medium">{event.date}</span>
                     </div>
 
-                    <div className="flex items-center gap-2 text-white">
+                    <div className={`flex items-center gap-2 text-white ${index === 1 ? "flex-row-reverse justify-end" : ""}`}>
                       <Clock className="w-5 h-5 text-white flex-shrink-0" />
                       <span className="font-medium">{event.time}</span>
                     </div>
 
-                    <div className="flex items-start gap-2 text-white">
+                    <div className={`flex items-start gap-2 text-white ${index === 1 ? "flex-row-reverse justify-end" : ""}`}>
                       <MapPin className="w-5 h-5 text-white flex-shrink-0 mt-0.5" />
-                      <span className="font-medium whitespace-pre-line">{event.venue}</span>
+                      <span className={`font-medium whitespace-pre-line ${index === 1 ? "text-right" : ""}`}>{event.venue}</span>
                     </div>
                   </div>
 
