@@ -1,4 +1,5 @@
 import { Calendar, Clock, MapPin } from "lucide-react";
+import walimaFrame from "@/assets/walima-frame-original.jpg";
 
 const events = [
   {
@@ -28,12 +29,27 @@ const Timeline = () => {
   return (
     <section id="timeline" className="py-20 bg-white">
       <div className="container mx-auto px-6">
-        <h2 className="text-4xl md:text-5xl font-serif text-center mb-4 text-wedding-text">
-          Our Celebration Journey
-        </h2>
-        <p className="text-center text-wedding-text-light mb-16 max-w-2xl mx-auto">
-          Join us for multiple events as we celebrate our union with family and friends
-        </p>
+        <div className="relative max-w-3xl mx-auto mb-16">
+          {/* Decorative frame behind heading */}
+          <div 
+            className="absolute inset-0 -top-8 -bottom-8 opacity-20"
+            style={{
+              backgroundImage: `url(${walimaFrame})`,
+              backgroundSize: 'contain',
+              backgroundPosition: 'center',
+              backgroundRepeat: 'no-repeat',
+              filter: 'brightness(0) saturate(100%) invert(16%) sepia(44%) saturate(1891%) hue-rotate(314deg) brightness(91%) contrast(93%)',
+            }}
+          />
+          <div className="relative">
+            <h2 className="text-4xl md:text-5xl font-serif text-center mb-4 text-wedding-text">
+              Our Celebration Journey
+            </h2>
+            <p className="text-center text-wedding-text-light max-w-2xl mx-auto">
+              Join us for multiple events as we celebrate our union with family and friends
+            </p>
+          </div>
+        </div>
 
         <div className="max-w-4xl mx-auto">
           <div className="relative">
