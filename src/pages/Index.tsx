@@ -18,7 +18,7 @@ const Index = () => {
       </div>
       <Parking />
       <Accommodation />
-      <footer className="bg-secondary py-8 text-center">
+      <footer className="py-8 text-center" style={{ backgroundColor: 'hsl(210, 25%, 94%)' }}>
         <p className="text-foreground">
           If you have any questions, please don't hesitate to contact Nimrah on 0429601658 or reach out to Farhana on 0404185125.
         </p>
