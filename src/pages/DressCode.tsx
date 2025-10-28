@@ -11,7 +11,7 @@ const events = [
   {
     name: "Mehndi",
     date: "June 6th, 2025",
-    dressCode: "Colorful traditional attire encouraged. Ladies: vibrant shalwar kameez, lehenga, colorful dresses, or Indo-Western outfits. Gentlemen: kurta pajama or traditional wear.",
+    dressCode: "Colorful traditional attire encouraged. Ladies: vibrant shalwar kameez, shararas, colorful dresses, or Indo-Western outfits. Gentlemen: kurta pajama or traditional wear.",
   },
   {
     name: "Reception",
