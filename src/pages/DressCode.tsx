@@ -66,9 +66,12 @@ const DressCode = () => {
               
               {/* Outfit Inspiration Images */}
               {event.images && event.images.length > 0 && (
-                <div className={`grid gap-4 ${event.images.length > 1 ? 'md:grid-cols-2' : 'md:grid-cols-1'} max-w-md`}>
+                <div className={`grid gap-4 ${event.images.length > 1 ? 'md:grid-cols-2' : 'md:grid-cols-1'} ${event.name === 'Reception' ? 'max-w-3xl' : 'max-w-md'}`}>
                   {event.images.map((image, imgIndex) => (
-                    <div key={imgIndex} className="overflow-hidden rounded-xl">
+                    <div 
+                      key={imgIndex} 
+                      className={`overflow-hidden rounded-xl ${event.name === 'Reception' && imgIndex === 1 ? 'md:translate-y-8' : ''}`}
+                    >
                       <img 
                         src={image} 
                         alt={`${event.name} outfit inspiration ${imgIndex + 1}`}
