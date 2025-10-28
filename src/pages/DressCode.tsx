@@ -56,7 +56,7 @@ const DressCode = () => {
           {events.map((event, index) => (
             <div
               key={index}
-              className={`bg-white/10 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/15 transition-all ${event.name === 'Reception' ? 'pb-24 md:pb-32' : ''}`}
+              className={`bg-white/10 backdrop-blur-sm rounded-2xl p-8 hover:bg-white/15 transition-all ${event.name === 'Reception' ? 'pb-60 md:pb-80' : ''}`}
             >
               <h2 className="text-3xl font-serif text-white mb-2">
                 {event.name}
