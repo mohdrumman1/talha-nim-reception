@@ -8,6 +8,7 @@ import receptionOutfit from "@/assets/reception-outfit.jpg";
 import receptionOutfit2 from "@/assets/reception-outfit-2.jpg";
 import mehndiOutfit1 from "@/assets/mehndi-outfit-1.jpg";
 import mehndiOutfit2 from "@/assets/mehndi-outfit-2.jpg";
+import mehndiOutfit3 from "@/assets/mehndi-outfit-3.jpg";
 
 const events = [
   {
@@ -20,7 +21,7 @@ const events = [
     name: "Mehndi",
     date: "June 6th, 2025",
     dressCode: "Colorful traditional attire encouraged. Ladies: vibrant shalwar kameez, shararas, colorful dresses, or Indo-Western outfits. Gentlemen: kurta pajama or traditional wear.",
-    images: [mehndiOutfit1, mehndiOutfit2],
+    images: [mehndiOutfit1, mehndiOutfit3, mehndiOutfit2],
   },
   {
     name: "Reception",
