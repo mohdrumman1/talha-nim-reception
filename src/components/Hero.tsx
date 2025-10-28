@@ -26,7 +26,7 @@ const Hero = () => {
         <p className="text-3xl md:text-4xl mb-6 font-light">
           ﷽
         </p>
-        <h1 className="font-serif text-6xl md:text-8xl font-bold mb-4">
+        <h1 className="font-serif text-6xl md:text-8xl font-bold mb-4 tracking-tight">
           Nimrah & Talha
         </h1>
         <p className="text-xl md:text-2xl mb-8 font-light">
