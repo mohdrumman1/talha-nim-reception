@@ -153,9 +153,12 @@ const Accommodation = () => {
 
           {/* Sydney Hotels */}
           <div>
-            <h3 className="text-3xl font-serif font-semibold mb-8 text-wedding-text text-center">
-              Sydney Accommodation
-            </h3>
+          <h3 className="text-3xl font-serif font-semibold mb-4 text-wedding-text text-center">
+            Sydney Accommodation
+          </h3>
+          <p className="text-sm text-wedding-text-light text-center mb-8 max-w-4xl mx-auto">
+            Please Note: Discounts are based on our occupancy and availability, depending on dates the discount might not be available due to better deals online, hence our best flexible rate will apply.
+          </p>
           <div className="grid md:grid-cols-2 gap-6">
             {hotels.map((hotel, index) => (
               <Card key={index} className="p-6 hover:shadow-lg transition-shadow">
