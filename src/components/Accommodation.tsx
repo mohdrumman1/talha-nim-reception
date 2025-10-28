@@ -12,6 +12,13 @@ const Accommodation = () => {
       url: "https://www.hilton.com/en/hotels/sydhitw-hilton-sydney/",
     },
     {
+      name: "Sofitel Sydney Darling Harbour",
+      description: "10% off Best Available Rate.\nUse the Corporate/Promotional Code BGPG",
+      distance: "1 km from CBD / 1 km from Doltone House Jones Bay Wharf",
+      price: "",
+      url: "https://www.sofitelsydneydarlingharbour.com.au/",
+    },
+    {
       name: "The Star Grand Hotel",
       description: "25% off best available daily Best Flexible Rate.\nUse special code DOLTNSTAR",
       distance: "2 km from CBD / 1.5 km from Doltone House Jones Bay Wharf",
@@ -31,13 +38,6 @@ const Accommodation = () => {
       distance: "1.5 km from CBD / 2.5 km from Doltone House Jones Bay Wharf",
       price: "",
       url: "https://www.ovolohotels.com",
-    },
-    {
-      name: "Sofitel Sydney Darling Harbour",
-      description: "10% off Best Available Rate.\nUse the Corporate/Promotional Code BGPG",
-      distance: "1 km from CBD / 1 km from Doltone House Jones Bay Wharf",
-      price: "",
-      url: "https://www.sofitelsydneydarlingharbour.com.au/",
     },
     {
       name: "Sydney Central Hotel",
