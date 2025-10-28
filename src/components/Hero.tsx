@@ -30,7 +30,7 @@ const Hero = () => {
           Talha & Nimrah
         </h1>
         <p className="text-xl md:text-2xl mb-8 font-light">
-          Are celebrating their union in marriage
+          Invite you to share in the celebration of their wedding
         </p>
         <Button
           onClick={() => scrollToSection("rsvp")}
