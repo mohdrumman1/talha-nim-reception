@@ -27,7 +27,7 @@ const Hero = () => {
           ﷽
         </p>
         <h1 className="font-serif text-6xl md:text-8xl font-bold mb-4">
-          Nimrah & Talha
+          Talha & Nimrah
         </h1>
         <p className="text-xl md:text-2xl mb-8 font-light">
           Invite you to share in the celebration of their wedding
