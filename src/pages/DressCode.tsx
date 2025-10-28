@@ -26,7 +26,7 @@ const events = [
   {
     name: "Reception",
     date: "June 13th, 2026",
-    dressCode: "Black tie optional. Ladies: elegant evening gowns, formal sarees, or lehengas. Gentlemen: suits, tuxedos, or sherwani.",
+    dressCode: "Black tie optional. Ladies: formal dresses or elegant evening gowns, formal sarees, or lehengas. Gentlemen: suits, tuxedos, or sherwani.",
     images: [receptionOutfit, receptionOutfit2],
   },
 ];
