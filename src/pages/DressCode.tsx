@@ -2,6 +2,8 @@ import { useNavigate } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import nikahOutfit from "@/assets/nikah-outfit.jpg";
+import nikahOutfit2 from "@/assets/nikah-outfit-2.jpg";
+import nikahOutfit3 from "@/assets/nikah-outfit-3.jpg";
 import receptionOutfit from "@/assets/reception-outfit.jpg";
 import receptionOutfit2 from "@/assets/reception-outfit-2.jpg";
 import mehndiOutfit1 from "@/assets/mehndi-outfit-1.jpg";
@@ -12,7 +14,7 @@ const events = [
     name: "Nikah / Ceremony",
     date: "June 5th, 2025",
     dressCode: "Formal/Traditional attire. Ladies may wear shalwar kameez, saree, or formal dresses (arms and legs should be covered if you're entering the mosque). Gentlemen may wear kurta pajama or suits.",
-    images: [nikahOutfit],
+    images: [nikahOutfit2, nikahOutfit3],
   },
   {
     name: "Mehndi",
@@ -66,11 +68,11 @@ const DressCode = () => {
               
               {/* Outfit Inspiration Images */}
               {event.images && event.images.length > 0 && (
-                <div className={`grid gap-4 ${event.images.length > 1 ? 'md:grid-cols-2' : 'md:grid-cols-1'} ${event.name === 'Reception' ? 'max-w-3xl' : 'max-w-md'}`}>
+                <div className={`grid gap-4 ${event.images.length > 1 ? 'md:grid-cols-2' : 'md:grid-cols-1'} ${event.name === 'Reception' || event.name === 'Nikah / Ceremony' ? 'max-w-3xl' : 'max-w-md'}`}>
                   {event.images.map((image, imgIndex) => (
                     <div 
                       key={imgIndex} 
-                      className={`overflow-hidden rounded-xl ${event.name === 'Reception' && imgIndex === 1 ? 'md:translate-y-8' : ''}`}
+                      className={`overflow-hidden rounded-xl ${(event.name === 'Reception' || event.name === 'Nikah / Ceremony') && imgIndex === 1 ? 'md:translate-y-8' : ''}`}
                     >
                       <img 
                         src={image} 
