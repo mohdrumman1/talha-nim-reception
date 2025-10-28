@@ -3,6 +3,7 @@ import { ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import nikahOutfit from "@/assets/nikah-outfit.jpg";
 import receptionOutfit from "@/assets/reception-outfit.jpg";
+import receptionOutfit2 from "@/assets/reception-outfit-2.jpg";
 import mehndiOutfit1 from "@/assets/mehndi-outfit-1.jpg";
 import mehndiOutfit2 from "@/assets/mehndi-outfit-2.jpg";
 
@@ -23,7 +24,7 @@ const events = [
     name: "Reception",
     date: "June 13th, 2026",
     dressCode: "Black tie optional. Ladies: elegant evening gowns, formal sarees, or lehengas. Gentlemen: suits, tuxedos, or sherwani.",
-    images: [receptionOutfit],
+    images: [receptionOutfit, receptionOutfit2],
   },
 ];
 
