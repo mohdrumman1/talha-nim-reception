@@ -69,7 +69,7 @@ const DressCode = () => {
               
               {/* Outfit Inspiration Images */}
               {event.images && event.images.length > 0 && (
-                <div className={`grid gap-4 ${event.images.length > 1 ? 'md:grid-cols-2' : 'md:grid-cols-1'} ${(event.name === 'Reception' || event.name === 'Nikah / Ceremony') ? 'max-w-3xl' : 'max-w-md'}`}>
+                <div className={`grid gap-4 ${event.images.length === 3 ? 'md:grid-cols-3' : event.images.length > 1 ? 'md:grid-cols-2' : 'md:grid-cols-1'} ${(event.name === 'Reception' || event.name === 'Nikah / Ceremony') ? 'max-w-3xl' : event.name === 'Mehndi' ? 'max-w-4xl' : 'max-w-md'}`}>
                   {event.images.map((image, imgIndex) => (
                     <div 
                       key={imgIndex} 
