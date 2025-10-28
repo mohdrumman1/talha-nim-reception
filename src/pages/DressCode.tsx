@@ -1,22 +1,29 @@
 import { useNavigate } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import nikahOutfit from "@/assets/nikah-outfit.jpg";
+import receptionOutfit from "@/assets/reception-outfit.jpg";
+import mehndiOutfit1 from "@/assets/mehndi-outfit-1.jpg";
+import mehndiOutfit2 from "@/assets/mehndi-outfit-2.jpg";
 
 const events = [
   {
     name: "Nikah / Ceremony",
     date: "June 5th, 2025",
     dressCode: "Formal/Traditional attire. Ladies may wear shalwar kameez, saree, or formal dresses (arms and legs should be covered if you're entering the mosque). Gentlemen may wear kurta pajama or suits.",
+    images: [nikahOutfit],
   },
   {
     name: "Mehndi",
     date: "June 6th, 2025",
     dressCode: "Colorful traditional attire encouraged. Ladies: vibrant shalwar kameez, shararas, colorful dresses, or Indo-Western outfits. Gentlemen: kurta pajama or traditional wear.",
+    images: [mehndiOutfit1, mehndiOutfit2],
   },
   {
     name: "Reception",
     date: "June 13th, 2026",
     dressCode: "Black tie optional. Ladies: elegant evening gowns, formal sarees, or lehengas. Gentlemen: suits, tuxedos, or sherwani.",
+    images: [receptionOutfit],
   },
 ];
 
@@ -52,9 +59,24 @@ const DressCode = () => {
                 {event.name}
               </h2>
               <p className="text-white/70 mb-4 text-sm">{event.date}</p>
-              <p className="text-white/90 leading-relaxed text-lg">
+              <p className="text-white/90 leading-relaxed text-lg mb-6">
                 {event.dressCode}
               </p>
+              
+              {/* Outfit Inspiration Images */}
+              {event.images && event.images.length > 0 && (
+                <div className={`grid gap-4 ${event.images.length > 1 ? 'md:grid-cols-2' : 'md:grid-cols-1'}`}>
+                  {event.images.map((image, imgIndex) => (
+                    <div key={imgIndex} className="overflow-hidden rounded-xl">
+                      <img 
+                        src={image} 
+                        alt={`${event.name} outfit inspiration ${imgIndex + 1}`}
+                        className="w-full h-auto object-cover hover:scale-105 transition-transform duration-300"
+                      />
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           ))}
         </div>
