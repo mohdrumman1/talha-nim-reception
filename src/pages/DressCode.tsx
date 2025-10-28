@@ -39,7 +39,7 @@ const DressCode = () => {
           Dress Code
         </h1>
         <p className="text-center text-white/90 mb-16 max-w-2xl mx-auto text-lg">
-          To make getting ready easier, we've shared some outfit ideas for our events.
+          For guests who may not have attended a celebration like this before, we've shared some outfit inspiration to help make getting ready simple and fun.
         </p>
 
         <div className="max-w-4xl mx-auto space-y-8">
