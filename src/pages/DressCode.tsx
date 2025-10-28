@@ -35,7 +35,7 @@ const DressCode = () => {
 
   return (
     <div className="min-h-screen" style={{ backgroundColor: '#802445' }}>
-      <div className="container mx-auto px-6 py-12">
+      <div className="container mx-auto px-6 py-12 pb-24">
         <Button
           onClick={() => navigate("/")}
           variant="ghost"
