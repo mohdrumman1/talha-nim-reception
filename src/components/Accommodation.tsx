@@ -162,7 +162,7 @@ const Accommodation = () => {
                 <h4 className="text-xl font-serif font-semibold mb-3 text-wedding-text">
                   {hotel.name}
                 </h4>
-                <p className="text-wedding-text-light mb-4">{hotel.description}</p>
+                <p className="text-wedding-text-light mb-4 text-sm whitespace-pre-line">{hotel.description}</p>
                 <div className="space-y-2 mb-4">
                   <p className="text-sm text-wedding-text-light">
                     Distance: {hotel.distance}
