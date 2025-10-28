@@ -72,7 +72,7 @@ const DressCode = () => {
                   {event.images.map((image, imgIndex) => (
                     <div 
                       key={imgIndex} 
-                      className={`overflow-hidden rounded-xl ${((event.name === 'Reception' || event.name === 'Nikah / Ceremony') && imgIndex === 1) ? 'md:translate-y-[calc(2rem+1cm)]' : ''}`}
+                      className={`overflow-hidden rounded-xl ${((event.name === 'Reception' || event.name === 'Nikah / Ceremony') && imgIndex === 1) ? 'md:translate-y-[calc(2rem+3cm)]' : ''}`}
                     >
                       <img 
                         src={image} 
