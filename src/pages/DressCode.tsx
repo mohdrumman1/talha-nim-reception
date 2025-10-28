@@ -14,7 +14,7 @@ const events = [
     name: "Nikah / Ceremony",
     date: "June 5th, 2025",
     dressCode: "Formal/Traditional attire. Ladies may wear shalwar kameez, saree, or formal dresses (arms and legs should be covered if you're entering the mosque). Gentlemen may wear kurta pajama or suits.",
-    images: [nikahOutfit, nikahOutfit2, nikahOutfit3],
+    images: [nikahOutfit, nikahOutfit3, nikahOutfit2],
   },
   {
     name: "Mehndi",
