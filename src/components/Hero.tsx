@@ -11,7 +11,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-end justify-center overflow-hidden pb-16"
+      className="relative min-h-screen flex items-end justify-center overflow-hidden pb-32"
     >
       <div
         className="absolute inset-0 bg-cover bg-center"
