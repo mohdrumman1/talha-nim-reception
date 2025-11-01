@@ -1,5 +1,4 @@
 import { Calendar, Clock, MapPin } from "lucide-react";
-import nikahCalligraphy from "@/assets/nikah-calligraphy.jpg";
 
 const events = [
   {
@@ -58,49 +57,30 @@ const Timeline = () => {
                   }`}
                   style={{ backgroundColor: '#802445' }}
                 >
-                  <div className={`${index === 0 ? "md:grid md:grid-cols-2 md:gap-6 md:items-start" : ""}`}>
-                    <div>
-                      <h3 className="text-2xl md:text-3xl font-serif text-white mb-4">
-                        {event.name}
-                      </h3>
+                  <h3 className="text-2xl md:text-3xl font-serif text-white mb-4">
+                    {event.name}
+                  </h3>
 
-                      <div className={`space-y-3 ${index % 2 === 0 ? "" : "md:flex md:flex-col md:items-end"}`}>
-                        <div className={`flex items-center gap-2 text-white ${index === 1 ? "flex-row-reverse justify-end" : ""}`}>
-                          <Calendar className="w-5 h-5 text-white flex-shrink-0" />
-                          <span className="font-medium">{event.date}</span>
-                        </div>
-
-                        <div className={`flex items-center gap-2 text-white ${index === 1 ? "flex-row-reverse justify-end" : ""}`}>
-                          <Clock className="w-5 h-5 text-white flex-shrink-0" />
-                          <span className="font-medium">{event.time}</span>
-                        </div>
-
-                        <div className={`flex items-start gap-2 text-white ${index === 1 ? "flex-row-reverse justify-end" : ""}`}>
-                          <MapPin className="w-5 h-5 text-white flex-shrink-0 mt-0.5" />
-                          <span className={`font-medium whitespace-pre-line ${index === 1 ? "text-right" : ""}`}>{event.venue}</span>
-                        </div>
-                      </div>
-
-                      <p className="mt-4 text-white/90 leading-relaxed">
-                        {event.description}
-                      </p>
+                  <div className={`space-y-3 ${index % 2 === 0 ? "" : "md:flex md:flex-col md:items-end"}`}>
+                    <div className={`flex items-center gap-2 text-white ${index === 1 ? "flex-row-reverse justify-end" : ""}`}>
+                      <Calendar className="w-5 h-5 text-white flex-shrink-0" />
+                      <span className="font-medium">{event.date}</span>
                     </div>
-                    
-                    {index === 0 && (
-                      <div className="hidden md:flex flex-col items-center justify-center mt-6 md:mt-0">
-                        <div className="w-48 h-48 rounded-lg flex items-center justify-center mb-3" style={{ backgroundColor: '#802445' }}>
-                          <img 
-                            src={nikahCalligraphy} 
-                            alt="Nikah Calligraphy" 
-                            className="w-40 h-40 object-contain"
-                          />
-                        </div>
-                        <p className="text-white/90 text-center italic text-sm">
-                          "From my sunnah is al-Nikah"
-                        </p>
-                      </div>
-                    )}
+
+                    <div className={`flex items-center gap-2 text-white ${index === 1 ? "flex-row-reverse justify-end" : ""}`}>
+                      <Clock className="w-5 h-5 text-white flex-shrink-0" />
+                      <span className="font-medium">{event.time}</span>
+                    </div>
+
+                    <div className={`flex items-start gap-2 text-white ${index === 1 ? "flex-row-reverse justify-end" : ""}`}>
+                      <MapPin className="w-5 h-5 text-white flex-shrink-0 mt-0.5" />
+                      <span className={`font-medium whitespace-pre-line ${index === 1 ? "text-right" : ""}`}>{event.venue}</span>
+                    </div>
                   </div>
+
+                  <p className="mt-4 text-white/90 leading-relaxed">
+                    {event.description}
+                  </p>
                 </div>
               </div>
             ))}
