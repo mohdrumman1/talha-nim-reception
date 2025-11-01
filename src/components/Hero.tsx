@@ -26,15 +26,21 @@ const Hero = () => {
         <p className="text-3xl md:text-4xl mb-6 font-light">
           ﷽
         </p>
-        <h1 className="font-serif text-6xl md:text-8xl font-bold mb-2 tracking-tight">
-          Nimrah & Talha
-        </h1>
-        <p className="text-sm md:text-base mb-1 font-light opacity-90">
-          Daughter of Farhana and Shahul Mujahid
-        </p>
-        <p className="text-sm md:text-base mb-8 font-light opacity-90">
-          Son of Attiya and Mohammad Hussain
-        </p>
+        <div className="mb-8">
+          <h1 className="font-serif text-6xl md:text-8xl font-bold mb-2 tracking-tight">
+            Nimrah
+          </h1>
+          <p className="text-sm md:text-base mb-6 font-light opacity-90">
+            Daughter of Farhana and Shahul Mujahid
+          </p>
+          <p className="text-4xl md:text-5xl font-serif mb-6">&</p>
+          <h1 className="font-serif text-6xl md:text-8xl font-bold mb-2 tracking-tight">
+            Talha
+          </h1>
+          <p className="text-sm md:text-base mb-8 font-light opacity-90">
+            Son of Attiya and Mohammad Hussain
+          </p>
+        </div>
         <p className="text-xl md:text-2xl mb-8 font-light">
           Invite you to share in the celebration of their wedding
         </p>
