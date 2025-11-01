@@ -91,9 +91,9 @@ const Timeline = () => {
                         <img 
                           src={nikahCalligraphy} 
                           alt="Nikah Calligraphy" 
-                          className="w-56 h-56 object-contain"
+                          className="w-48 h-48 object-contain"
                         />
-                        <p className="text-white/90 text-center mt-1 italic">
+                        <p className="text-white/90 text-center mt-2 italic">
                           "From my sunnah is al-Nikah"
                         </p>
                       </div>
