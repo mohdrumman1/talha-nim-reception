@@ -22,7 +22,7 @@ const Hero = () => {
         <div className="absolute inset-0 bg-black/30"></div>
       </div>
 
-      <div className="relative z-10 text-center text-white px-6 animate-in fade-in duration-1000 mt-8">
+      <div className="relative z-10 text-center text-white px-6 animate-in fade-in duration-1000 mt-16">
         <p className="text-3xl md:text-4xl mb-4 font-light">
           ﷽
         </p>
