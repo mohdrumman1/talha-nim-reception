@@ -22,14 +22,17 @@ const Hero = () => {
         <div className="absolute inset-0 bg-black/30"></div>
       </div>
 
-      <div className="relative z-10 text-center text-white px-6 animate-in fade-in duration-1000">
-        <p className="text-3xl md:text-4xl mb-6 font-light">
+      <div className="relative z-10 text-center text-white px-6 animate-in fade-in duration-1000 mt-8">
+        <p className="text-3xl md:text-4xl mb-4 font-light">
           ﷽
         </p>
-        <h1 className="font-serif text-6xl md:text-8xl font-bold mb-4 tracking-tight">
+        <h1 className="font-serif text-6xl md:text-8xl font-bold mb-1 tracking-tight">
           Nimrah & Talha
         </h1>
-        <p className="text-xl md:text-2xl mb-8 font-light">
+        <p className="text-sm md:text-base mb-3 font-light opacity-90">
+          Daughter of Farhana and Shahul Mujahid and Son of Attiya and Mohammad Hussain
+        </p>
+        <p className="text-xl md:text-2xl mb-6 font-light">
           Invite you to share in the celebration of their wedding
         </p>
         <Button
