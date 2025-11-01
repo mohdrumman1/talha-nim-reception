@@ -93,7 +93,7 @@ const Timeline = () => {
                           alt="Nikah Calligraphy" 
                           className="w-48 h-48 object-contain"
                         />
-                        <p className="text-white/90 text-center mt-2 italic">
+                        <p className="text-white/90 text-center mt-0.5 italic">
                           "From my sunnah is al-Nikah"
                         </p>
                       </div>
