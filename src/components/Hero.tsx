@@ -46,7 +46,7 @@ const Hero = () => {
 
       <button
         onClick={() => scrollToSection("countdown")}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-white animate-bounce"
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-white animate-bounce flex items-center justify-center"
       >
         <ChevronDown size={40} />
       </button>
