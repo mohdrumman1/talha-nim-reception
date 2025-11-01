@@ -1,5 +1,4 @@
 import { Calendar, Clock, MapPin } from "lucide-react";
-import tikkaLogo from "@/assets/tikka-ceremony-logo.jpg";
 
 const events = [
   {
@@ -55,15 +54,14 @@ const Timeline = () => {
                 <div
                   className={`rounded-2xl p-6 md:p-8 shadow-lg hover:shadow-xl transition-shadow ${
                     index % 2 === 0 ? "md:mr-8" : "md:ml-8"
-                  } ${index === 0 ? "md:grid md:grid-cols-2 md:gap-6" : ""}`}
+                  }`}
                   style={{ backgroundColor: '#802445' }}
                 >
-                  <div>
-                    <h3 className="text-2xl md:text-3xl font-serif text-white mb-4">
-                      {event.name}
-                    </h3>
+                  <h3 className="text-2xl md:text-3xl font-serif text-white mb-4">
+                    {event.name}
+                  </h3>
 
-                    <div className={`space-y-3 ${index % 2 === 0 ? "" : "md:flex md:flex-col md:items-end"}`}>
+                  <div className={`space-y-3 ${index % 2 === 0 ? "" : "md:flex md:flex-col md:items-end"}`}>
                     <div className={`flex items-center gap-2 text-white ${index === 1 ? "flex-row-reverse justify-end" : ""}`}>
                       <Calendar className="w-5 h-5 text-white flex-shrink-0" />
                       <span className="font-medium">{event.date}</span>
@@ -80,20 +78,9 @@ const Timeline = () => {
                     </div>
                   </div>
 
-                    <p className="mt-4 text-white/90 leading-relaxed">
-                      {event.description}
-                    </p>
-                  </div>
-                  
-                  {index === 0 && (
-                    <div className="hidden md:flex items-center justify-center">
-                      <img 
-                        src={tikkaLogo} 
-                        alt="Tikka Ceremony" 
-                        className="w-48 h-48 object-contain"
-                      />
-                    </div>
-                  )}
+                  <p className="mt-4 text-white/90 leading-relaxed">
+                    {event.description}
+                  </p>
                 </div>
               </div>
             ))}
