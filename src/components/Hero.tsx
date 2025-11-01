@@ -11,7 +11,7 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative min-h-screen flex items-end justify-center overflow-hidden pb-32"
+      className="relative min-h-screen flex items-end justify-center overflow-hidden pb-24"
     >
       <div
         className="absolute inset-0 bg-cover bg-center"
@@ -22,7 +22,7 @@ const Hero = () => {
         <div className="absolute inset-0 bg-black/30"></div>
       </div>
 
-      <div className="relative z-10 text-center text-white px-6 animate-in fade-in duration-1000 mt-16">
+      <div className="relative z-10 text-center text-white px-6 animate-in fade-in duration-1000 mb-8">
         <p className="text-3xl md:text-4xl mb-4 font-light">
           ﷽
         </p>
@@ -46,7 +46,7 @@ const Hero = () => {
 
       <button
         onClick={() => scrollToSection("countdown")}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-white animate-bounce flex items-center justify-center"
+        className="absolute bottom-28 left-1/2 -translate-x-1/2 text-white animate-bounce flex items-center justify-center"
       >
         <ChevronDown size={40} />
       </button>
