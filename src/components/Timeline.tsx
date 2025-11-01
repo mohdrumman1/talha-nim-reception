@@ -88,11 +88,13 @@ const Timeline = () => {
                     
                     {index === 0 && (
                       <div className="hidden md:flex flex-col items-center justify-center mt-6 md:mt-0">
-                        <img 
-                          src={nikahCalligraphy} 
-                          alt="Nikah Calligraphy" 
-                          className="w-48 h-48 object-contain mb-3"
-                        />
+                        <div className="w-48 h-48 rounded-lg flex items-center justify-center mb-3" style={{ backgroundColor: '#802445' }}>
+                          <img 
+                            src={nikahCalligraphy} 
+                            alt="Nikah Calligraphy" 
+                            className="w-40 h-40 object-contain"
+                          />
+                        </div>
                         <p className="text-white/90 text-center italic text-sm">
                           "From my sunnah is al-Nikah"
                         </p>
