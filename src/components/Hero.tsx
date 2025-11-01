@@ -30,7 +30,7 @@ const Hero = () => {
           Nimrah & Talha
         </h1>
         <p className="text-sm md:text-base mb-4 font-light opacity-90">
-          (daughter of Farhana and Shahul Mujahid) and (son of Attiya and Mohammad Hussein)
+          Daughter of Farhana and Shahul Mujahid and Son of Attiya and Mohammad Hussain
         </p>
         <p className="text-xl md:text-2xl mb-8 font-light">
           Invite you to share in the celebration of their wedding
