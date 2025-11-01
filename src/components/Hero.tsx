@@ -32,7 +32,7 @@ const Hero = () => {
         <p className="text-sm md:text-base mb-3 font-light opacity-90">
           Daughter of Farhana and Shahul Mujahid and Son of Attiya and Mohammad Hussain
         </p>
-        <p className="text-xl md:text-2xl mb-12 font-light">
+        <p className="text-xl md:text-2xl mb-6 font-light">
           Invite you to share in the celebration of their wedding
         </p>
         <Button
