@@ -20,7 +20,7 @@ const Index = () => {
       <Accommodation />
       <footer className="py-8 text-center" style={{ backgroundColor: 'hsl(210, 25%, 94%)' }}>
         <p className="text-foreground">
-          If you have any questions, please don't hesitate to contact Nimrah on 0429601658 or reach out to Farhana on 0404185125.
+          If you have any questions, please don't hesitate to contact Farhana on 0404185125, Attiya on 0497295169 or Nimrah on 0429601658.
         </p>
       </footer>
     </div>
