@@ -10,6 +10,16 @@ const corsHeaders = {
     "authorization, x-client-info, apikey, content-type",
 };
 
+// HTML escaping function to prevent XSS in email templates
+function escapeHtml(unsafe: string): string {
+  return unsafe
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#039;");
+}
+
 interface RSVPRequest {
   fullName: string;
   email: string;
@@ -51,6 +61,19 @@ const handler = async (req: Request): Promise<Response> => {
 
     if (!rsvpData.eventResponses || rsvpData.eventResponses.length === 0) {
       throw new Error("At least one event response is required");
+    }
+
+    // Rate limiting: Check for duplicate submissions within last hour
+    const oneHourAgo = new Date(Date.now() - 3600000).toISOString();
+    const { data: recentSubmissions } = await supabase
+      .from("rsvps")
+      .select("created_at")
+      .eq("email", rsvpData.email.trim().toLowerCase())
+      .gte("created_at", oneHourAgo)
+      .limit(1);
+
+    if (recentSubmissions && recentSubmissions.length > 0) {
+      throw new Error("You've already submitted an RSVP recently. Please wait before submitting again.");
     }
 
     // Insert into database (no RETURNING to avoid RLS on SELECT)
@@ -114,7 +137,7 @@ const handler = async (req: Request): Promise<Response> => {
             </div>
             
             <div class="content">
-              <p>Dear ${rsvpData.fullName},</p>
+              <p>Dear ${escapeHtml(rsvpData.fullName)},</p>
               <p>Thank you for your RSVP! We have received your response and are so excited to celebrate with you.</p>
               
               <div class="divider"></div>
@@ -122,21 +145,21 @@ const handler = async (req: Request): Promise<Response> => {
               <div class="section">
                 <h2>Your RSVP Details</h2>
                 <p><strong>Number of Guests:</strong> ${rsvpData.numberOfGuests}</p>
-                <p><strong>Dietary Requirements:</strong> ${dietaryText}</p>
-                ${rsvpData.specialRequests ? `<p><strong>Special Requests:</strong> ${rsvpData.specialRequests}</p>` : ""}
+                <p><strong>Dietary Requirements:</strong> ${escapeHtml(dietaryText)}</p>
+                ${rsvpData.specialRequests ? `<p><strong>Special Requests:</strong> ${escapeHtml(rsvpData.specialRequests)}</p>` : ""}
               </div>
               
               ${attendingEvents ? `
               <div class="section">
                 <h2>Events You'll Be Attending</h2>
-                <p class="event-list">${attendingEvents}</p>
+                <p class="event-list">${escapeHtml(attendingEvents)}</p>
               </div>
               ` : ""}
               
               ${notAttendingEvents ? `
               <div class="section">
                 <h2>Events You Won't Be Attending</h2>
-                <p class="event-list">${notAttendingEvents}</p>
+                <p class="event-list">${escapeHtml(notAttendingEvents)}</p>
               </div>
               ` : ""}
               
@@ -144,7 +167,7 @@ const handler = async (req: Request): Promise<Response> => {
               <div class="section">
                 <h2>Additional Guests</h2>
                 ${rsvpData.extraGuests.map((guest) => `
-                  <p>• ${guest.name}${guest.dietary ? ` (${guest.dietary})` : ""}</p>
+                  <p>• ${escapeHtml(guest.name)}${guest.dietary ? ` (${escapeHtml(guest.dietary)})` : ""}</p>
                 `).join("")}
               </div>
               ` : ""}
