@@ -174,9 +174,6 @@ const RSVPPage = () => {
             <h1 className="text-4xl md:text-5xl font-serif mb-4 text-wedding-text">
               Thank you! Your RSVP has been received.
             </h1>
-            <p className="text-lg text-wedding-text-light">
-              We've sent a confirmation email to {submittedData.email}
-            </p>
           </div>
 
           <Card className="p-8 mb-8">
