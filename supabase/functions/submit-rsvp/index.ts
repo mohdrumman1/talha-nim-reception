@@ -1,6 +1,6 @@
 import { serve } from "https://deno.land/std@0.190.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2.39.3";
-import { Resend } from "npm:resend@4.0.0";
+import { Resend } from "https://esm.sh/resend@4.0.0";
 
 const resend = new Resend(Deno.env.get("RESEND_API_KEY"));
 
@@ -53,8 +53,8 @@ const handler = async (req: Request): Promise<Response> => {
       throw new Error("At least one event response is required");
     }
 
-    // Insert into database
-    const { data: rsvpRecord, error: dbError } = await supabase
+    // Insert into database (no RETURNING to avoid RLS on SELECT)
+    const { error: dbError } = await supabase
       .from("rsvps")
       .insert({
         full_name: rsvpData.fullName.trim(),
@@ -64,16 +64,14 @@ const handler = async (req: Request): Promise<Response> => {
         special_requests: rsvpData.specialRequests?.trim() || null,
         event_responses: rsvpData.eventResponses,
         extra_guests: rsvpData.extraGuests || [],
-      })
-      .select()
-      .single();
+      });
 
     if (dbError) {
       console.error("Database error:", dbError);
       throw new Error("Failed to save RSVP");
     }
 
-    console.log("RSVP saved to database:", rsvpRecord);
+    console.log("RSVP saved to database");
 
     // Build event summary for email
     const attendingEvents = rsvpData.eventResponses
@@ -174,8 +172,7 @@ const handler = async (req: Request): Promise<Response> => {
     return new Response(
       JSON.stringify({ 
         success: true, 
-        message: "RSVP submitted successfully",
-        data: rsvpRecord 
+        message: "RSVP submitted successfully"
       }),
       {
         status: 200,
